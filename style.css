@@ -221,3 +221,14 @@ section.sponsors{margin-top:42px!important;}
   #nextmatch .next-teams>span:first-child{justify-content:flex-end!important;text-align:right!important;}
   #nextmatch .next-teams>span:last-child{justify-content:flex-start!important;text-align:left!important;}
 }
+
+/* Hard mobile layout fix for match panel: shrink grid tracks and contain badges */
+@media screen and (max-width:600px){
+ #nextmatch, #nextmatch *{box-sizing:border-box!important;}
+ #nextmatch{width:calc(100% - 20px)!important;margin-left:auto!important;margin-right:auto!important;padding:14px 8px!important;overflow:hidden!important;}
+ #nextmatch .next-teams{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)!important;width:100%!important;min-width:0!important;gap:3px!important;overflow:hidden!important;}
+ #nextmatch .next-teams>span{min-width:0!important;width:100%!important;max-width:100%!important;display:flex!important;align-items:center!important;gap:4px!important;overflow:hidden!important;}
+ #nextmatch .next-teams>span img.team-logo{display:block!important;position:static!important;float:none!important;width:34px!important;height:34px!important;min-width:34px!important;max-width:34px!important;flex:0 0 34px!important;padding:3px!important;margin:0!important;object-fit:contain!important;}
+ #nextmatch .next-teams>span>span{flex:1 1 0!important;width:auto!important;min-width:0!important;max-width:100%!important;font-size:12px!important;line-height:1.12!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
+ #nextmatch .next-teams>strong{min-width:24px!important;font-size:11px!important;}
+}
