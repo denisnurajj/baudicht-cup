@@ -210,3 +210,14 @@ section.sponsors{margin-top:42px!important;}
 #nextmatch .next-teams>span>span{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important;white-space:normal!important;}
 #nextmatch .next-teams>span img.team-logo{flex-shrink:0!important;max-width:100%!important;}
 @media(max-width:600px){#nextmatch{padding:18px 10px!important;}#nextmatch .next-teams{gap:6px!important;}#nextmatch .next-teams>span{gap:7px!important;}#nextmatch .next-teams>span>span{font-size:clamp(13px,3.5vw,17px)!important;line-height:1.15!important;}#nextmatch .next-teams>span img.team-logo{width:44px!important;height:44px!important;flex-basis:44px!important;padding:4px!important;}#nextmatch .next-teams>span:first-child{justify-content:flex-end!important;text-align:right!important;}#nextmatch .next-teams>span:last-child{justify-content:flex-start!important;text-align:left!important;}#nextmatch .next-teams>strong{font-size:13px!important;}}
+
+
+/* MOBILE FEATURED MATCH: keep team crest fully inside the panel */
+@media(max-width:600px){
+  #nextmatch .next-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;width:100%!important;max-width:100%!important;overflow:hidden!important;}
+  #nextmatch .next-teams>span{display:flex!important;min-width:0!important;width:100%!important;max-width:100%!important;overflow:hidden!important;flex-wrap:nowrap!important;box-sizing:border-box!important;}
+  #nextmatch .next-teams>span img.team-logo{width:40px!important;height:40px!important;min-width:40px!important;max-width:40px!important;flex:0 0 40px!important;box-sizing:border-box!important;object-fit:contain!important;}
+  #nextmatch .next-teams>span>span{display:block!important;flex:1 1 0!important;width:0!important;min-width:0!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
+  #nextmatch .next-teams>span:first-child{justify-content:flex-end!important;text-align:right!important;}
+  #nextmatch .next-teams>span:last-child{justify-content:flex-start!important;text-align:left!important;}
+}
