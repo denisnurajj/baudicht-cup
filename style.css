@@ -232,3 +232,13 @@ section.sponsors{margin-top:42px!important;}
  #nextmatch .next-teams>span>span{flex:1 1 0!important;width:auto!important;min-width:0!important;max-width:100%!important;font-size:12px!important;line-height:1.12!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
  #nextmatch .next-teams>strong{min-width:24px!important;font-size:11px!important;}
 }
+
+/* Corrected mobile match layout: flex was used before, not grid; wrap names explicitly */
+@media screen and (max-width:600px){
+ #nextmatch{width:calc(100% - 24px)!important;padding:14px 10px!important;overflow:hidden!important;}
+ #nextmatch .next-teams{display:grid!important;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)!important;align-items:center!important;gap:6px!important;width:100%!important;min-width:0!important;}
+ #nextmatch .next-teams>span{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:5px!important;min-width:0!important;width:100%!important;max-width:100%!important;overflow:hidden!important;font-size:12px!important;line-height:1.15!important;text-align:center!important;overflow-wrap:anywhere!important;}
+ #nextmatch .next-teams>span img.team-logo{width:46px!important;height:46px!important;max-width:46px!important;min-width:46px!important;flex:0 0 46px!important;object-fit:contain!important;position:static!important;float:none!important;margin:0!important;}
+ #nextmatch .next-teams>span .team-name{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
+ #nextmatch .next-teams>strong{font-size:12px!important;min-width:30px!important;}
+}
