@@ -302,7 +302,7 @@ section.sponsors{margin-top:42px!important;}
 #sponsorRotationTrack .brand-asi{background:#ffeb00!important;}
 #sponsorRotationTrack .brand-recupo{background:#101626!important;}
 #sponsorRotationTrack .brand-malerteam{background:#123d20!important;}
-#sponsorRotationTrack .brand-mska{background:#00351b!important;}
+#sponsorRotationTrack .brand-mska{background:#03250b!important;}
 #sponsorRotationTrack .brand-helvetia,#sponsorRotationTrack .brand-gianuzzi,#sponsorRotationTrack .brand-mobilezone,#sponsorRotationTrack .brand-east,#sponsorRotationTrack .brand-treff,#sponsorRotationTrack .brand-swisslife{background:#fff!important;}
 
 
@@ -386,5 +386,5 @@ section.sponsors{margin-top:42px!important;}
 #sponsorRotationTrack .rotation-partner-11 img{max-width:72%!important;max-height:112px!important;object-fit:contain!important;object-position:center!important;clip-path:none!important;transform:none!important;}
 
 /* F+F sponsor: consistent dark green background in grid and rotating slide */
-.sponsor-grid .sponsor-card:nth-child(11){background:#00351b!important;border-color:#00351b!important;}
-#sponsorRotationTrack .rotation-partner-11{background:#00351b!important;}
+.sponsor-grid .sponsor-card:nth-child(11){background:#03250b!important;border-color:#03250b!important;}
+#sponsorRotationTrack .rotation-partner-11{background:#03250b!important;}
