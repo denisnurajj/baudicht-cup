@@ -492,3 +492,10 @@ body{padding-left:0!important;margin-left:0!important;}
 #standings table{background:transparent!important;}
 #standings tbody tr,#standings tbody tr:nth-child(even){background:rgba(8,14,30,.64)!important;}
 #standings tbody td{background:transparent!important;}
+
+.standings-watermark-wrap{position:relative!important;overflow:hidden!important;isolation:isolate!important;}
+.standings-watermark-img{position:absolute!important;right:0!important;top:0!important;height:100%!important;width:48%!important;object-fit:contain!important;object-position:right center!important;opacity:.38!important;z-index:0!important;pointer-events:none!important;display:block!important;}
+.standings-watermark-wrap table{position:relative!important;z-index:1!important;background:transparent!important;}
+.standings-watermark-wrap table th{background:rgba(18,22,34,.95)!important;}
+.standings-watermark-wrap table td{background:rgba(9,16,32,.50)!important;}
+.standings-watermark-wrap table tbody tr:nth-child(even) td{background:rgba(9,16,32,.42)!important;}
