@@ -501,7 +501,7 @@ body{padding-left:0!important;margin-left:0!important;}
 
 /* FORCE THE BACKGROUND ON THE PAGE, NOT AS AN INLINE CONTENT ELEMENT */
 html{background:#031638!important;}
-body{margin:0!important;min-height:100vh!important;background-color:#031638!important;background-image:url("./baudichtcup-background.svg")!important;background-position:center center!important;background-size:cover!important;background-repeat:no-repeat!important;background-attachment:fixed!important;}
+body{margin:0!important;min-height:100vh!important;background-color:#031638!important;background-image:url("./baudichtcup-background.svg?v=2")!important;background-position:center top!important;background-size:100% 100vh!important;background-repeat:no-repeat!important;background-attachment:fixed!important;}
 body::before,body::after{content:none!important;display:none!important;}
 header{background:rgba(2,18,43,.62)!important;}
 main{background:transparent!important;}
@@ -509,4 +509,4 @@ main{background:transparent!important;}
 #table.tab #standings::before,#table.tab #standings::after,#table.tab::before,#table.tab::after{display:none!important;content:none!important;}
 #table.tab #standings th{background:rgba(12,40,82,.88)!important;}
 #table.tab #standings td{background:rgba(2,16,42,.42)!important;}
-@media(max-width:850px){body{background-attachment:scroll!important;background-size:cover!important;background-position:center top!important;}}
+@media(max-width:850px){body{background-attachment:scroll!important;background-size:auto 100vh!important;background-position:center top!important;}}
