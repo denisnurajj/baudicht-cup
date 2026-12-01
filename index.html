@@ -28,4 +28,4 @@ originals.forEach((card,i)=>{
 const slides=[...track.children];if(!slides.length)return;
 let index=0;slides.forEach((s,i)=>{s.classList.remove('incoming','outgoing');s.classList.toggle('active',i===0)});
 setInterval(()=>{const next=(index+1)%slides.length,old=slides[index],fresh=slides[next];old.classList.remove('active');old.classList.add('outgoing');fresh.classList.remove('outgoing','active');fresh.classList.add('incoming');setTimeout(()=>{old.classList.remove('outgoing');fresh.classList.remove('incoming');fresh.classList.add('active');index=next},850)},5000);
-})();;</script></section></main><script src="config.js?v=livecardsfix7"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js?v=mobilematchwrap20261128"></script></body></html>
+})();;</script></section></main><script src="config.js?v=liveconfigfix20261201"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js?v=liveappfix20261201"></script></body></html>
