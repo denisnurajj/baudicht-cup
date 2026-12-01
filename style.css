@@ -476,3 +476,10 @@ body{background-image:linear-gradient(rgba(4,14,42,.18),rgba(4,14,42,.18)),url('
 #standings{background-color:rgba(5,20,50,.28)!important;position:relative!important;}
 #standings table{background-color:rgba(5,20,50,.35)!important;}
 #standings td{background-color:rgba(5,20,50,.28)!important;}
+
+/* FORCE watermark as independent fixed layer; does not affect layout */
+body{position:relative!important;isolation:isolate!important;}
+body::after{content:''!important;display:block!important;position:fixed!important;right:2vw!important;top:50%!important;transform:translateY(-50%)!important;width:min(42vw,620px)!important;height:min(82vh,1000px)!important;background-image:url('./baudicht-trophy-watermark.svg?v=2')!important;background-repeat:no-repeat!important;background-position:center!important;background-size:contain!important;opacity:.20!important;pointer-events:none!important;z-index:0!important;}
+header,main,footer{position:relative!important;z-index:1!important;}
+#standings{position:relative!important;z-index:2!important;}
+@media(max-width:850px){body::after{right:-10vw!important;width:68vw!important;height:70vh!important;opacity:.15!important;}}
