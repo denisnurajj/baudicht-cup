@@ -470,40 +470,13 @@ body{padding-left:0!important;margin-left:0!important;}
 #standings{width:100%!important;max-width:100%!important;flex:none!important;}
 
 
-/* Live-only subtle trophy background. Admin page remains untouched. */
-body{background-image:linear-gradient(rgba(4,14,42,.18),rgba(4,14,42,.18)),url('baudicht-trophy-watermark.svg')!important;background-repeat:no-repeat!important;background-position:right 8% center!important;background-size:min(46vw,650px) auto!important;background-attachment:fixed!important;}
-@media(max-width:850px){body{background-position:right -10% center!important;background-size:min(68vw,460px) auto!important;background-attachment:scroll!important;}}
-#standings{background-color:rgba(5,20,50,.28)!important;position:relative!important;}
-#standings table{background-color:rgba(5,20,50,.35)!important;}
-#standings td{background-color:rgba(5,20,50,.28)!important;}
-
-/* FORCE watermark as independent fixed layer; does not affect layout */
-body{position:relative!important;isolation:isolate!important;}
-body::after{content:''!important;display:block!important;position:fixed!important;right:2vw!important;top:50%!important;transform:translateY(-50%)!important;width:min(42vw,620px)!important;height:min(82vh,1000px)!important;background-image:url('./baudicht-trophy-watermark.svg?v=2')!important;background-repeat:no-repeat!important;background-position:center!important;background-size:contain!important;opacity:.20!important;pointer-events:none!important;z-index:0!important;}
-header,main,footer{position:relative!important;z-index:1!important;}
-#standings{position:relative!important;z-index:2!important;}
-@media(max-width:850px){body::after{right:-10vw!important;width:68vw!important;height:70vh!important;opacity:.15!important;}}
-
-/* Strongly visible watermark directly inside the standings container */
-#standings{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:rgba(4,16,42,.32)!important;}
-#standings::before{content:''!important;position:absolute!important;inset:0!important;background:none!important;opacity:1!important;z-index:0!important;}
-#standings::after{content:''!important;position:absolute!important;right:0!important;top:0!important;bottom:0!important;width:48%!important;background-image:url('./baudicht-trophy-watermark.svg?v=2')!important;background-repeat:no-repeat!important;background-position:right center!important;background-size:contain!important;opacity:.45!important;pointer-events:none!important;z-index:0!important;display:block!important;}
-#standings table{position:relative!important;z-index:1!important;background:transparent!important;}
-#standings td{background:rgba(4,16,42,.40)!important;}
-#standings th{position:relative!important;z-index:1!important;}
-@media(max-width:850px){#standings::after{width:55%!important;opacity:.25!important;}}
-
-/* FINAL: trophy watermark on live standings section, beneath table text */
-#table.tab{position:relative!important;isolation:isolate!important;background-image:url('./baudicht-trophy-watermark.svg?v=3')!important;background-repeat:no-repeat!important;background-position:right 24px center!important;background-size:min(44vw,560px) auto!important;}
-#table.tab h2,#table.tab #standings{position:relative!important;z-index:1!important;}
-#table.tab #standings{background:transparent!important;overflow:visible!important;}
-#table.tab #standings::before,#table.tab #standings::after{display:none!important;content:none!important;}
-#table.tab #standings table{position:relative!important;z-index:1!important;background:transparent!important;}
+/* Clean live-table trophy watermark */
+#table.tab{position:relative;isolation:isolate;overflow:hidden;background:transparent!important;}
+#table.tab::before{content:"";position:absolute;right:2%;top:50%;transform:translateY(-50%);width:min(44%,560px);height:90%;background:url("./baudicht-trophy-watermark.svg") no-repeat center/contain;opacity:.17;pointer-events:none;z-index:0;}
+#table.tab h2,#table.tab #standings{position:relative;z-index:1;}
+#table.tab #standings{background:transparent!important;}
+#table.tab #standings table{position:relative;z-index:1;background:transparent!important;}
+#table.tab #standings th{background:rgba(20,25,38,.82)!important;}
+#table.tab #standings td{background:rgba(10,12,18,.72)!important;}
 #table.tab #standings tbody tr{background:transparent!important;}
-#table.tab #standings td{background:rgba(5,20,50,.56)!important;}
-@media(max-width:850px){#table.tab{background-position:right -40px center!important;background-size:min(65vw,440px) auto!important;}}
-
-/* Inline watermark directly on the standings table */
-#standings table{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTAwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmYzNmM1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNGI4M2ZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNzUgOTVDNjAgNDAgNTAgMjIwIDg1IDMzMGMyNCA4MCA3NSAxMTUgMTI1IDEzMHYxODBsLTkwIDkwaDM2MGwtOTAtOTBWNDYwYzUwLTE1IDEwMS01MCAxMjUtMTMwIDM1LTExMCAyNS0yOTAtOTAtMjM1LTUgMTAwLTU1IDE3MC0xMzAgMTkwLTc1LTIwLTEyNS05MC0xMzAtMTkweiIvPjxwYXRoIGQ9Ik0xNzUgOTVjMjAgMTMwIDc1IDIxMCAxMjUgMjIwIDUwLTEwIDEwNS05MCAxMjUtMjIwTTIyMCA2NDBoMTYwIi8+PC9nPjxnIGZpbGw9IiNmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+PHRleHQgeD0iMzAwIiB5PSI0NDAiIGZvbnQtc2l6ZT0iNTAiPkJBVURJQ0hUPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iNTA1IiBmb250LXNpemU9IjY1IiBsZXR0ZXItc3BhY2luZz0iOCI+Q1VQPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iNTcwIiBmb250LXNpemU9IjQ0IiBsZXR0ZXItc3BhY2luZz0iMTAiPjIwMjY8L3RleHQ+PC9nPjwvc3ZnPg==)!important;background-repeat:no-repeat!important;background-position:right 12px center!important;background-size:contain!important;background-color:transparent!important;}
-#standings td{background-color:rgba(4,15,40,.48)!important;}
-#standings th{background-color:rgba(4,15,40,.65)!important;}
+@media(max-width:850px){#table.tab::before{right:-5%;width:65%;height:80%;opacity:.13;}}
