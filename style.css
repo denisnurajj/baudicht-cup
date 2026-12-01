@@ -417,3 +417,8 @@ section.sponsors{margin-top:42px!important;}
 #standings{flex:1!important;min-width:0!important;}
 @media(max-width:850px){#teamLogoSidebar{display:none!important;}}
 body{padding-left:0!important;}
+
+/* Undo separate logo sidebar: logos remain directly in each table team cell */
+#teamLogoSidebar,.table-with-crests{display:none!important;}
+#standings{width:100%!important;max-width:100%!important;}
+body{padding-left:0!important;}
