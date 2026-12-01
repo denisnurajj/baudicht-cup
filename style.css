@@ -388,3 +388,7 @@ section.sponsors{margin-top:42px!important;}
 /* F+F sponsor: consistent dark green background in grid and rotating slide */
 .sponsor-grid .sponsor-card:nth-child(11){background:#03250b!important;border-color:#03250b!important;}
 #sponsorRotationTrack .rotation-partner-11{background:#03250b!important;}
+
+/* F+F: match the deep green of the logo artwork itself */
+.sponsor-grid .sponsor-card:nth-child(11){background:#00270c!important;border-color:#00270c!important;}
+#sponsorRotationTrack .rotation-partner-11{background:#00270c!important;}
