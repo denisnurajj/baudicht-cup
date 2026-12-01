@@ -491,3 +491,12 @@ body{padding-left:0!important;margin-left:0!important;}
 #table.tab #standings td{background:rgba(5,15,39,.45)!important;}
 #table.tab #standings th{background:rgba(18,48,95,.88)!important;}
 @media(max-width:850px){#table.tab::before{width:95%!important;opacity:.42!important;background-position:center center!important;}}
+
+/* FINAL BACKGROUND REPLACEMENT: reference scene */
+html,body{min-height:100%!important;background:#031638!important;}
+body{background-image:url("./baudichtcup-background.svg?v=1")!important;background-repeat:no-repeat!important;background-position:center top!important;background-size:cover!important;background-attachment:fixed!important;}
+#standings::before,#standings::after,#table.tab::before,#table.tab::after{content:none!important;display:none!important;background-image:none!important;}
+#table.tab,#table.tab #standings,#table.tab #standings table{background:transparent!important;}
+#table.tab #standings th{background:rgba(12,40,82,.88)!important;}
+#table.tab #standings td{background:rgba(2,16,42,.42)!important;}
+@media(max-width:850px){body{background-size:auto 100vh!important;background-position:center top!important;background-attachment:scroll!important;}}
