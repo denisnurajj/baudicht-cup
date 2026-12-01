@@ -17,4 +17,41 @@ document.getElementById('refresh').onclick=async()=>{await B.load();draw();statu
 document.getElementById('advanceko').onclick=async()=>{await save('KO-Daten gespeichert');draw();};
 document.getElementById('resetresults').onclick=async()=>{if(!confirm('Alle Resultate löschen?'))return;try{B.data.matches.forEach(m=>{m.hs=null;m.as=null;});Object.values(B.data.playoffs||{}).forEach(arr=>Array.isArray(arr)&&arr.forEach(m=>{m.hs=null;m.as=null;m.winnerOverride=null;}));await save('Ergebnisse zurückgesetzt');draw();}catch(e){status('Zurücksetzen fehlgeschlagen: '+e.message);console.error(e);}};
 document.getElementById('saveteams').onclick=async()=>{const field=document.getElementById('teams');const names=field.value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(names.length!==24){status('Es wurden '+names.length+' Namen erkannt. Bitte exakt 24 Zeilen ausfüllen.');return;}const previous=B.data.teams.slice();try{status('Speichere 24 Mannschaften…');B.data.teams=names;await B.save();draw();status('✓ Mannschaftsnamen gespeichert.');}catch(e){B.data.teams=previous;draw();status('FEHLER beim Speichern: '+(e.message||e));console.error(e);}};
-document.getElementById('newfixtures').onclick=async()=>{try{status('Spielplan wird erstellt…');const teams=B.data.teams;const games=B.makeFixtures(teams);if(!games||games.length!==48)throw new Error('Es konnten nicht 48 Spiele erzeugt werden.');B.data.matches=games;B.data.playoffs={};await B.save();status('Neuer Spielplan erstellt und gespeichert ✓');draw();}catch(e){status('Fehler: '+(e.message||e));console.error(e);}};})();
+document.getElementById('newfixtures').onclick=async()=>{
+ try{
+  status('Spielplan wird optimiert…');
+  const teams=B.data.teams, base=B.makeFixtures(teams);
+  if(!base||base.length!==48)throw new Error('Es konnten nicht 48 Spiele erzeugt werden.');
+  const teamSlots=teams.map((_,t)=>base.map((m,i)=>(m.h===t||m.a===t)?i:-1).filter(x=>x>=0));
+  let best=base.slice(),bestScore=Infinity;
+  const score=arr=>{
+   const pos=Array.from({length:24},()=>[]);
+   arr.forEach((m,i)=>{pos[m.h].push(i);pos[m.a].push(i);});
+   let s=0;
+   pos.forEach(p=>{p.sort((a,b)=>a-b);for(let j=1;j<p.length;j++){
+    const gap=p[j]-p[j-1];
+    s+=Math.pow(gap-12,2);
+    if(gap<5)s+=Math.pow(5-gap,2)*18;
+    if(gap>18)s+=Math.pow(gap-18,2)*12;
+   }});
+   return s;
+  };
+  for(let trial=0;trial<12;trial++){
+   let cur=base.slice().sort(()=>Math.random()-.5),cs=score(cur);
+   if(cs<bestScore){best=cur.slice();bestScore=cs;}
+   for(let it=0;it<1800;it++){
+    const a=Math.floor(Math.random()*48),b=Math.floor(Math.random()*48);
+    if(a===b)continue;
+    const cand=cur.slice();[cand[a],cand[b]]=[cand[b],cand[a]];
+    const ns=score(cand),temp=5+(1-it/1800)*30;
+    if(ns<cs||Math.random()<Math.exp((cs-ns)/temp)){cur=cand;cs=ns;}
+    if(cs<bestScore){best=cur.slice();bestScore=cs;}
+   }
+  }
+  B.data.matches=best.map(m=>({...m,hs:null,as:null}));
+  B.data.playoffs={};
+  await B.save();
+  status('Optimierter Spielplan gespeichert ✓ (Teams möglichst gleichmässig verteilt)');
+  draw();
+ }catch(e){status('Fehler: '+(e.message||e));console.error(e);}
+};})();
