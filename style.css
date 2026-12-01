@@ -384,3 +384,7 @@ section.sponsors{margin-top:42px!important;}
 #sponsorRotationTrack .rotation-partner-7 img{max-width:78%!important;max-height:112px!important;object-fit:contain!important;object-position:center!important;clip-path:inset(7% 0 7% 0)!important;transform:none!important;}
 #sponsorRotationTrack .rotation-partner-11{background:#fff!important;}
 #sponsorRotationTrack .rotation-partner-11 img{max-width:72%!important;max-height:112px!important;object-fit:contain!important;object-position:center!important;clip-path:none!important;transform:none!important;}
+
+/* F+F sponsor: consistent dark green background in grid and rotating slide */
+.sponsor-grid .sponsor-card:nth-child(11){background:#00351b!important;border-color:#00351b!important;}
+#sponsorRotationTrack .rotation-partner-11{background:#00351b!important;}
