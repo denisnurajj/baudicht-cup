@@ -510,3 +510,10 @@ main{background:transparent!important;}
 #table.tab #standings th{background:rgba(12,40,82,.88)!important;}
 #table.tab #standings td{background:rgba(2,16,42,.42)!important;}
 @media(max-width:850px){body{background-attachment:scroll!important;background-size:auto 100vh!important;background-position:center top!important;}}
+
+
+/* FINAL FIX: remove the oversized table trophy overlay; use the page background artwork only */
+#table.tab::before,#table.tab::after,#table.tab #standings::before,#table.tab #standings::after{content:none!important;display:none!important;background-image:none!important;}
+#table.tab{position:static!important;isolation:auto!important;overflow:visible!important;}
+#table.tab #standings{position:static!important;isolation:auto!important;overflow:visible!important;}
+#table.tab #standings table{position:relative!important;z-index:auto!important;}
