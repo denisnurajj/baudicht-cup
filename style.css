@@ -266,3 +266,9 @@ section.sponsors{margin-top:42px!important;}
 .sponsor-grid .sponsor-card:nth-child(11){background:#fff!important;}
 .sponsor-grid .sponsor-card:nth-child(6) img,.sponsor-grid .sponsor-card:nth-child(3) img,.sponsor-grid .sponsor-card:nth-child(7) img,.sponsor-grid .sponsor-card:nth-child(11) img{object-fit:cover!important;}
 .sponsor-grid .sponsor-card:nth-child(8) img,.sponsor-grid .sponsor-card:nth-child(9) img,.sponsor-grid .sponsor-card:nth-child(10) img{object-fit:contain!important;}
+
+/* Correct logo-specific sponsor styling without fragile nth-child selectors */
+.sponsor-grid .sponsor-card{padding:0!important;overflow:hidden!important;display:flex!important;align-items:center!important;justify-content:center!important;}
+.sponsor-grid .sponsor-card img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;}
+.sponsor-grid .sponsor-card img[alt="Nexi"]{object-fit:cover!important;}
+.sponsor-grid .sponsor-card img[alt="ASI"],.sponsor-grid .sponsor-card img[alt="RECUP"],.sponsor-grid .sponsor-card img[alt="Das Malerteam"],.sponsor-grid .sponsor-card img[alt="Gianuzzi Bad- und Haustechnik"],.sponsor-grid .sponsor-card img[alt="Helvetia Arlind Amidi"],.sponsor-grid .sponsor-card img[alt="MSKA Immobilien GmbH"]{object-fit:contain!important;background:#fff!important;}
