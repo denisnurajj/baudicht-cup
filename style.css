@@ -402,6 +402,12 @@ section.sponsors{margin-top:42px!important;}
 
 
 
+/* CRITICAL PAGE BACKGROUND RULES - placed before malformed legacy media section */
+html,body{background-color:#031638!important;min-height:100vh!important;}
+body{background-image:url("./baudichtcup-background.svg")!important;background-repeat:no-repeat!important;background-position:center top!important;background-size:cover!important;background-attachment:fixed!important;margin:0!important;}
+header{background:rgba(2,18,43,.62)!important;}main{background:transparent!important;}
+#table.tab,#table.tab #standings,#table.tab #standings table{background:transparent!important;}
+#table.tab #standings::before,#table.tab #standings::after,#table.tab::before,#table.tab::after{content:none!important;display:none!important;}
 @media(max-width:1250px){
 
 /* Sidebar visibility/layout correction */
