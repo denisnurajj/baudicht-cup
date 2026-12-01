@@ -486,16 +486,8 @@ body{padding-left:0!important;margin-left:0!important;}
 #standings tbody tr:nth-child(n+10):nth-child(-n+25) td{background:rgba(55,45,20,.40)!important;}
 @media(max-width:600px){#standings table{background-position:right center!important;background-size:auto 75%!important;}}
 
-/* Trophy watermark on the entire live table panel, behind table content */
-#table.tab{position:relative!important;isolation:isolate!important;}
-#table.tab::before{content:""!important;position:absolute!important;z-index:-1!important;pointer-events:none!important;top:0!important;right:0!important;bottom:0!important;width:65%!important;background-image:url("./baudicht-cup-trophy.svg")!important;background-repeat:no-repeat!important;background-position:right center!important;background-size:contain!important;opacity:.38!important;}
-#standings table{background:transparent!important;}
-#standings tbody tr,#standings tbody tr:nth-child(even){background:rgba(8,14,30,.64)!important;}
-#standings tbody td{background:transparent!important;}
-
-.standings-watermark-wrap{position:relative!important;overflow:hidden!important;isolation:isolate!important;}
-.standings-watermark-img{position:absolute!important;right:0!important;top:0!important;height:100%!important;width:48%!important;object-fit:contain!important;object-position:right center!important;opacity:.38!important;z-index:0!important;pointer-events:none!important;display:block!important;}
-.standings-watermark-wrap table{position:relative!important;z-index:1!important;background:transparent!important;}
-.standings-watermark-wrap table th{background:rgba(18,22,34,.95)!important;}
-.standings-watermark-wrap table td{background:rgba(9,16,32,.50)!important;}
-.standings-watermark-wrap table tbody tr:nth-child(even) td{background:rgba(9,16,32,.42)!important;}
+/* Restore clean readable standings while troubleshooting watermark */
+#standings table{background:#161616!important;background-image:none!important;}
+#standings th{background:#222!important;}
+#standings td{background:transparent!important;}
+#standings tbody tr:nth-child(even){background:#111!important;}
