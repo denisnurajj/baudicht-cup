@@ -492,12 +492,15 @@ body{padding-left:0!important;margin-left:0!important;}
 #table.tab #standings th{background:rgba(18,48,95,.88)!important;}
 @media(max-width:850px){#table.tab::before{width:95%!important;opacity:.42!important;background-position:center center!important;}}
 
-/* PAGE BACKGROUND: Baudicht Cup stadium scene */
-html,body{min-height:100%!important;background-color:#031638!important;}
-body{background:url("./baudichtcup-background.svg?v=1") center top / cover no-repeat fixed!important;}
-header{background:rgba(3,20,48,.78)!important;}
+
+/* FORCE THE BACKGROUND ON THE PAGE, NOT AS AN INLINE CONTENT ELEMENT */
+html{background:#031638!important;}
+body{margin:0!important;min-height:100vh!important;background-color:#031638!important;background-image:url("./baudichtcup-background.svg")!important;background-position:center center!important;background-size:cover!important;background-repeat:no-repeat!important;background-attachment:fixed!important;}
+body::before,body::after{content:none!important;display:none!important;}
+header{background:rgba(2,18,43,.62)!important;}
 main{background:transparent!important;}
 #table.tab,#table.tab #standings,#table.tab #standings table{background:transparent!important;}
+#table.tab #standings::before,#table.tab #standings::after,#table.tab::before,#table.tab::after{display:none!important;content:none!important;}
 #table.tab #standings th{background:rgba(12,40,82,.88)!important;}
 #table.tab #standings td{background:rgba(2,16,42,.42)!important;}
-@media(max-width:850px){body{background-attachment:scroll!important;background-size:auto 100vh!important;}}
+@media(max-width:850px){body{background-attachment:scroll!important;background-size:cover!important;background-position:center top!important;}}
