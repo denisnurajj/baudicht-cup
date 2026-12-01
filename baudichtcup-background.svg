@@ -4,7 +4,7 @@
 <g fill="#061b40" stroke="#164b9a" stroke-width="4"><rect x="-30" y="340" width="145" height="310" rx="40"/><path d="M-30 410 Q55 430 115 410 M-30 465 Q55 485 115 465 M-30 520 Q55 540 115 520"/><rect x="110" y="520" width="210" height="130" rx="55"/><rect x="180" y="565" width="130" height="85"/><rect x="240" y="585" width="100" height="65"/></g><g fill="#ff27a9"><rect x="145" y="555" width="22" height="14"/><rect x="195" y="570" width="16" height="22"/><rect x="230" y="570" width="16" height="22"/><rect x="270" y="580" width="16" height="20"/></g><path d="M44 300V555" stroke="#164b9a" stroke-width="6"/><path d="M40 298h9" stroke="#ff39b5" stroke-width="6"/>
 <path d="M0 555 Q300 650 630 800 Q940 900 1536 705V1024H0Z" fill="#06234d"/><path d="M0 720 Q330 800 600 870 Q1000 960 1536 705" fill="none" stroke="#ff28a8" stroke-opacity=".55" stroke-width="4"/><path d="M0 750 Q350 850 680 930 Q1100 1000 1536 700" fill="none" stroke="#061e46" stroke-width="90"/>
 <!-- Cup on the right, styled like the reference rather than the crude outline -->
-<g transform="translate(1200 95)">
+<g transform="translate(1150 115) scale(.72)">
 <path d="M115 115 C30 30 -5 5 90 20 C190 35 120 115 125 155 M335 115 C420 30 455 5 360 20 C260 35 330 115 325 155" fill="none" stroke="#ff39b5" stroke-width="8"/>
 <path d="M85 160 Q220 100 365 160 L350 455 Q340 555 270 600 L245 720 L315 755 Q220 805 125 755 L195 720 L170 600 Q100 555 100 455Z" fill="url(#cupfill)" stroke="#ff39b5" stroke-width="9"/>
 <path d="M85 160 Q-40 100 -60 265 Q-70 420 135 520 M365 160 Q490 100 510 265 Q520 420 315 520" fill="none" stroke="#ff39b5" stroke-width="9"/>
