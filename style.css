@@ -448,3 +448,13 @@ body{padding-left:0!important;}
 #teamLogoSidebar .club-crest{width:64px!important;height:72px!important;min-height:72px!important;background:transparent!important;border:0!important;padding:0!important;}
 #teamLogoSidebar .club-crest:first-child{margin-top:42px!important;}
 #teamLogoSidebar .club-crest img{max-width:56px!important;max-height:56px!important;}
+
+/* White outlined crest tiles: page background visible inside, vertical beside standings */
+.table-with-crests{display:flex!important;align-items:flex-start!important;gap:0!important;}
+#teamLogoSidebar{position:static!important;display:flex!important;flex-direction:column!important;flex:0 0 72px!important;width:72px!important;min-width:72px!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:0!important;margin:0!important;background:transparent!important;border:0!important;border-radius:0!important;gap:0!important;}
+#teamLogoSidebar .club-crest{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;width:72px!important;height:72px!important;min-height:72px!important;margin:0!important;padding:5px!important;background:transparent!important;border:1px solid #fff!important;border-radius:0!important;}
+#teamLogoSidebar .club-crest:first-child{margin-top:42px!important;}
+#teamLogoSidebar .club-crest img{max-width:56px!important;max-height:56px!important;width:auto!important;height:auto!important;object-fit:contain!important;}
+#teamLogoSidebar .club-crest.playoff-break{margin-top:0!important;}
+#standings{flex:1 1 auto!important;min-width:0!important;}
+@media(max-width:850px){#teamLogoSidebar{flex-basis:60px!important;width:60px!important;min-width:60px!important}#teamLogoSidebar .club-crest{width:60px!important;height:60px!important;min-height:60px!important}#teamLogoSidebar .club-crest img{max-width:48px!important;max-height:48px!important}}
