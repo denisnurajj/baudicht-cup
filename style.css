@@ -392,3 +392,7 @@ section.sponsors{margin-top:42px!important;}
 /* F+F: match the deep green of the logo artwork itself */
 .sponsor-grid .sponsor-card:nth-child(11){background:#00270c!important;border-color:#00270c!important;}
 #sponsorRotationTrack .rotation-partner-11{background:#00270c!important;}
+
+/* Cache-busting override: F+F tile and carousel slide */
+.sponsor-grid .sponsor-card:nth-child(11){background:#00270c!important;border:1px solid #00270c!important;}
+#sponsorRotationTrack .rotation-card:nth-child(11){background:#00270c!important;}
