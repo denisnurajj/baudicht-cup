@@ -422,3 +422,14 @@ body{padding-left:0!important;}
 #teamLogoSidebar,.table-with-crests{display:none!important;}
 #standings{width:100%!important;max-width:100%!important;}
 body{padding-left:0!important;}
+
+/* Logos vertically beside the live standings table */
+.table-with-crests{display:flex!important;align-items:flex-start!important;gap:10px!important;width:100%!important;}
+#teamLogoSidebar{position:static!important;display:flex!important;flex-direction:column!important;flex:0 0 88px!important;width:88px!important;min-width:88px!important;max-height:none!important;height:auto!important;overflow:visible!important;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;gap:0!important;}
+#teamLogoSidebar .club-crest{height:72px!important;min-height:72px!important;width:88px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:5px!important;background:transparent!important;border:0!important;border-radius:0!important;}
+#teamLogoSidebar .club-crest:first-child{margin-top:42px!important;}
+#teamLogoSidebar .club-crest img{max-width:62px!important;max-height:62px!important;width:auto!important;height:auto!important;object-fit:contain!important;}
+#teamLogoSidebar .club-crest.playoff-break{margin-top:22px!important;}
+#standings{flex:1 1 auto!important;min-width:0!important;width:auto!important;}
+#teamLogoSidebar{box-shadow:none!important;}
+@media(max-width:850px){.table-with-crests{gap:4px!important}#teamLogoSidebar{flex-basis:58px!important;width:58px!important;min-width:58px!important}#teamLogoSidebar .club-crest{width:58px!important;height:58px!important;min-height:58px!important}#teamLogoSidebar .club-crest:first-child{margin-top:40px!important}#teamLogoSidebar .club-crest img{max-width:48px!important;max-height:48px!important}}
