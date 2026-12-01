@@ -22,18 +22,27 @@ document.getElementById('newfixtures').onclick=async()=>{
   status('Spielplan wird optimiert…');
   const teams=B.data.teams, base=B.makeFixtures(teams);
   if(!base||base.length!==48)throw new Error('Es konnten nicht 48 Spiele erzeugt werden.');
-  const teamSlots=teams.map((_,t)=>base.map((m,i)=>(m.h===t||m.a===t)?i:-1).filter(x=>x>=0));
+  const target=teams.findIndex(t=>String(t).trim().toUpperCase()==='EISENFLCHTER EMRULI');
   let best=base.slice(),bestScore=Infinity;
   const score=arr=>{
    const pos=Array.from({length:24},()=>[]);
    arr.forEach((m,i)=>{pos[m.h].push(i);pos[m.a].push(i);});
    let s=0;
-   pos.forEach(p=>{p.sort((a,b)=>a-b);for(let j=1;j<p.length;j++){
-    const gap=p[j]-p[j-1];
-    s+=Math.pow(gap-12,2);
+   pos.forEach((p,idx)=>{p.sort((a,b)=>a-b);for(let j=1;j<p.length;j++){
+    const gap=p[j]-p[j-1];s+=Math.pow(gap-12,2);
     if(gap<5)s+=Math.pow(5-gap,2)*18;
     if(gap>18)s+=Math.pow(gap-18,2)*12;
    }});
+   if(target>=0){
+    const p=pos[target].sort((a,b)=>a-b);
+    if(p[0]<18)s+=(18-p[0])*1200; // Zielteam startet frühestens ungefähr 11:30
+    for(let j=1;j<p.length;j++){
+     const gap=p[j]-p[j-1];
+     s+=Math.pow(gap-12,2)*3; // auch für dieses Team möglichst ausgeglichene Abstände
+     if(gap<6)s+=(6-gap)*300;
+     if(gap>18)s+=(gap-18)*250;
+    }
+   }
    return s;
   };
   for(let trial=0;trial<12;trial++){
@@ -51,7 +60,7 @@ document.getElementById('newfixtures').onclick=async()=>{
   B.data.matches=best.map(m=>({...m,hs:null,as:null}));
   B.data.playoffs={};
   await B.save();
-  status('Optimierter Spielplan gespeichert ✓ (Teams möglichst gleichmässig verteilt)');
+  status('Spielplan optimiert und gespeichert ✓'+(target>=0?' · Eisenflächter Emruli später eingeplant':''));
   draw();
  }catch(e){status('Fehler: '+(e.message||e));console.error(e);}
 };})();
