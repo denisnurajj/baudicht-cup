@@ -313,3 +313,63 @@ section.sponsors{margin-top:42px!important;}
 /* Swisslife Select rotating sponsor: fit the entire banner logo inside the slide */
 #sponsorRotationTrack .brand-swisslife img{width:94%!important;max-width:94%!important;height:auto!important;max-height:118px!important;object-fit:contain!important;object-position:center center!important;margin:auto!important;transform:none!important;clip-path:none!important;}
 #sponsorRotationTrack .brand-swisslife{padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;}
+
+
+/* FINAL INDIVIDUAL SPONSOR SLIDE TUNING — 2026-12-01 */
+#sponsorRotationTrack .rotation-card{
+  box-sizing:border-box!important;
+  padding:0!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  overflow:hidden!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+#sponsorRotationTrack .rotation-card img{
+  display:block!important;
+  width:auto!important;
+  height:auto!important;
+  max-width:94%!important;
+  max-height:126px!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  margin:auto!important;
+  padding:0!important;
+  transform:none!important;
+  clip-path:none!important;
+}
+/* 1 — mobilezone: white, logo centered with a little breathing room */
+#sponsorRotationTrack .brand-mobilezone{background:#fff!important;}
+#sponsorRotationTrack .brand-mobilezone img{max-width:86%!important;max-height:108px!important;}
+/* 2 — Swisslife Select: full ad artwork, white and fully visible */
+#sponsorRotationTrack .brand-swisslife{background:#fff!important;}
+#sponsorRotationTrack .brand-swisslife img{max-width:98%!important;max-height:132px!important;}
+/* 3 — Nexi: blue brand tile */
+#sponsorRotationTrack .brand-nexi{background:#3035a5!important;}
+#sponsorRotationTrack .brand-nexi img{max-width:78%!important;max-height:124px!important;}
+/* 4 — Treff Bar: white tile, emblem centered and uncropped */
+#sponsorRotationTrack .brand-treff{background:#fff!important;}
+#sponsorRotationTrack .brand-treff img{max-width:74%!important;max-height:126px!important;}
+/* 5 — East Group: keep the text logo centered and balanced */
+#sponsorRotationTrack .brand-east{background:#fff!important;color:#111!important;}
+#sponsorRotationTrack .brand-east strong{font-size:clamp(22px,3vw,38px)!important;}
+#sponsorRotationTrack .brand-east small{font-size:clamp(12px,1.7vw,17px)!important;}
+/* 6 — ASI: white tile, yellow logo fully in frame */
+#sponsorRotationTrack .brand-asi{background:#fff!important;}
+#sponsorRotationTrack .brand-asi img{max-width:84%!important;max-height:120px!important;}
+/* 7 — RECUP: dark navy tile; remove embedded stripe/cropping effects and center */
+#sponsorRotationTrack .brand-recupo{background:#101626!important;}
+#sponsorRotationTrack .brand-recupo img{max-width:76%!important;max-height:120px!important;}
+/* 8 — Das Malerteam: dark green tile; fit logo without clipping */
+#sponsorRotationTrack .brand-malerteam{background:#123d20!important;}
+#sponsorRotationTrack .brand-malerteam img{max-width:88%!important;max-height:122px!important;}
+/* 9 — Gianuzzi: white tile */
+#sponsorRotationTrack .brand-gianuzzi{background:#fff!important;}
+#sponsorRotationTrack .brand-gianuzzi img{max-width:82%!important;max-height:116px!important;}
+/* 10 — Helvetia: white tile; use the whole advert artwork without cropping */
+#sponsorRotationTrack .brand-helvetia{background:#fff!important;}
+#sponsorRotationTrack .brand-helvetia img{max-width:98%!important;max-height:132px!important;}
+/* 11 — MSKA: white tile, proportional logo */
+#sponsorRotationTrack .brand-mska{background:#fff!important;}
+#sponsorRotationTrack .brand-mska img{max-width:84%!important;max-height:120px!important;}
