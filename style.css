@@ -272,3 +272,19 @@ section.sponsors{margin-top:42px!important;}
 .sponsor-grid .sponsor-card img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;}
 .sponsor-grid .sponsor-card img[alt="Nexi"]{object-fit:cover!important;}
 .sponsor-grid .sponsor-card img[alt="ASI"],.sponsor-grid .sponsor-card img[alt="RECUP"],.sponsor-grid .sponsor-card img[alt="Das Malerteam"],.sponsor-grid .sponsor-card img[alt="Gianuzzi Bad- und Haustechnik"],.sponsor-grid .sponsor-card img[alt="Helvetia Arlind Amidi"],.sponsor-grid .sponsor-card img[alt="MSKA Immobilien GmbH"]{object-fit:contain!important;background:#fff!important;}
+
+/* Fix rotating sponsor banner: tile background matches source branding, logo fills banner proportionally */
+#sponsorRotationTrack .rotation-card{padding:0!important;overflow:hidden!important;}
+#sponsorRotationTrack .rotation-card img{width:auto!important;height:auto!important;max-width:96%!important;max-height:155px!important;object-fit:contain!important;display:block!important;margin:auto!important;}
+#sponsorRotationTrack .rotation-partner-1{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-2{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-3{background:#3035a5!important;}
+#sponsorRotationTrack .rotation-partner-4{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-5{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-6{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-7{background:#101626!important;}
+#sponsorRotationTrack .rotation-partner-8{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-9{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-10{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-11{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-1 img,#sponsorRotationTrack .rotation-partner-2 img,#sponsorRotationTrack .rotation-partner-3 img,#sponsorRotationTrack .rotation-partner-4 img,#sponsorRotationTrack .rotation-partner-5 img,#sponsorRotationTrack .rotation-partner-6 img,#sponsorRotationTrack .rotation-partner-7 img,#sponsorRotationTrack .rotation-partner-8 img,#sponsorRotationTrack .rotation-partner-9 img,#sponsorRotationTrack .rotation-partner-10 img,#sponsorRotationTrack .rotation-partner-11 img{max-width:98%!important;max-height:155px!important;}
