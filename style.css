@@ -517,3 +517,6 @@ main{background:transparent!important;}
 #table.tab{position:static!important;isolation:auto!important;overflow:visible!important;}
 #table.tab #standings{position:static!important;isolation:auto!important;overflow:visible!important;}
 #table.tab #standings table{position:relative!important;z-index:auto!important;}
+
+/* Disable duplicate table overlays; use the trophy in the page background only */
+#table.tab::before,#table.tab::after,#table.tab #standings::before,#table.tab #standings::after{content:none!important;display:none!important;}
