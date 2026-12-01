@@ -408,3 +408,12 @@ section.sponsors{margin-top:42px!important;}
 #teamLogoSidebar{display:flex!important;width:120px!important;left:12px!important;top:145px!important;bottom:16px!important}
 @media(min-width:851px){body{padding-left:145px!important}}
 @media(max-width:850px){#teamLogoSidebar{display:none!important}body{padding-left:0!important}}
+
+/* Club logos inline beside standings, no fixed blank sidebar or page offset */
+#teamLogoSidebar{position:static!important;left:auto!important;top:auto!important;bottom:auto!important;width:112px!important;min-width:112px!important;height:auto!important;max-height:none!important;display:flex!important;flex-direction:column!important;overflow:visible!important;gap:8px!important;background:#075580!important;padding:8px!important;border-radius:10px!important;border:0!important;}
+#teamLogoSidebar .club-crest{min-height:64px!important;background:transparent!important;padding:4px!important;}
+#teamLogoSidebar .club-crest img{max-width:100%!important;max-height:60px!important;object-fit:contain!important;}
+.table-with-crests{display:flex!important;align-items:flex-start!important;gap:12px!important;width:100%!important;}
+#standings{flex:1!important;min-width:0!important;}
+@media(max-width:850px){#teamLogoSidebar{display:none!important;}}
+body{padding-left:0!important;}
