@@ -294,3 +294,13 @@ section.sponsors{margin-top:42px!important;}
 .sponsor-grid .sponsor-card:nth-child(6) img{object-fit:contain!important;width:96%!important;height:96%!important;max-width:96%!important;max-height:96%!important;padding:0!important;transform:none!important;}
 .sponsor-grid .sponsor-card:nth-child(7){background:#101626!important;border-color:#101626!important;}
 .sponsor-grid .sponsor-card:nth-child(7) img{object-fit:contain!important;width:96%!important;height:96%!important;max-width:96%!important;max-height:96%!important;padding:0!important;transform:none!important;}
+
+/* Definitive sponsor logo/background normalization: semantic carousel classes, no cropping */
+#sponsorRotationTrack .rotation-card{padding:0!important;border:0!important;box-shadow:none!important;overflow:hidden!important;}
+#sponsorRotationTrack .rotation-card img{display:block!important;width:auto!important;height:auto!important;max-width:96%!important;max-height:175px!important;object-fit:contain!important;object-position:center!important;margin:auto!important;}
+#sponsorRotationTrack .brand-nexi{background:#3035a5!important;}
+#sponsorRotationTrack .brand-asi{background:#ffeb00!important;}
+#sponsorRotationTrack .brand-recupo{background:#101626!important;}
+#sponsorRotationTrack .brand-malerteam{background:#123d20!important;}
+#sponsorRotationTrack .brand-mska{background:#00351b!important;}
+#sponsorRotationTrack .brand-helvetia,#sponsorRotationTrack .brand-gianuzzi,#sponsorRotationTrack .brand-mobilezone,#sponsorRotationTrack .brand-east,#sponsorRotationTrack .brand-treff,#sponsorRotationTrack .brand-swisslife{background:#fff!important;}
