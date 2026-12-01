@@ -373,3 +373,14 @@ section.sponsors{margin-top:42px!important;}
 /* 11 — MSKA: white tile, proportional logo */
 #sponsorRotationTrack .brand-mska{background:#fff!important;}
 #sponsorRotationTrack .brand-mska img{max-width:84%!important;max-height:120px!important;}
+
+
+/* FINAL FIX: RECUP and F+F sponsor banner/grid alignment */
+.sponsor-grid .sponsor-card:nth-child(7){background:#101626!important;border-color:#101626!important;}
+.sponsor-grid .sponsor-card:nth-child(7) img{width:78%!important;height:88%!important;max-width:78%!important;max-height:88%!important;object-fit:contain!important;object-position:center!important;clip-path:inset(7% 0 7% 0)!important;transform:none!important;background:transparent!important;}
+.sponsor-grid .sponsor-card:nth-child(11){background:#fff!important;border-color:#d7d7d7!important;}
+.sponsor-grid .sponsor-card:nth-child(11) img{width:72%!important;height:82%!important;max-width:72%!important;max-height:82%!important;object-fit:contain!important;object-position:center!important;clip-path:none!important;transform:none!important;background:transparent!important;}
+#sponsorRotationTrack .rotation-partner-7{background:#101626!important;}
+#sponsorRotationTrack .rotation-partner-7 img{max-width:78%!important;max-height:112px!important;object-fit:contain!important;object-position:center!important;clip-path:inset(7% 0 7% 0)!important;transform:none!important;}
+#sponsorRotationTrack .rotation-partner-11{background:#fff!important;}
+#sponsorRotationTrack .rotation-partner-11 img{max-width:72%!important;max-height:112px!important;object-fit:contain!important;object-position:center!important;clip-path:none!important;transform:none!important;}
