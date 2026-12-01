@@ -483,3 +483,12 @@ body::after{content:''!important;display:block!important;position:fixed!importan
 header,main,footer{position:relative!important;z-index:1!important;}
 #standings{position:relative!important;z-index:2!important;}
 @media(max-width:850px){body::after{right:-10vw!important;width:68vw!important;height:70vh!important;opacity:.15!important;}}
+
+/* Strongly visible watermark directly inside the standings container */
+#standings{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:rgba(4,16,42,.32)!important;}
+#standings::before{content:''!important;position:absolute!important;inset:0!important;background:none!important;opacity:1!important;z-index:0!important;}
+#standings::after{content:''!important;position:absolute!important;right:0!important;top:0!important;bottom:0!important;width:48%!important;background-image:url('./baudicht-trophy-watermark.svg?v=2')!important;background-repeat:no-repeat!important;background-position:right center!important;background-size:contain!important;opacity:.45!important;pointer-events:none!important;z-index:0!important;display:block!important;}
+#standings table{position:relative!important;z-index:1!important;background:transparent!important;}
+#standings td{background:rgba(4,16,42,.40)!important;}
+#standings th{position:relative!important;z-index:1!important;}
+@media(max-width:850px){#standings::after{width:55%!important;opacity:.25!important;}}
