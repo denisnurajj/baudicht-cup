@@ -458,3 +458,8 @@ body{padding-left:0!important;}
 #teamLogoSidebar .club-crest.playoff-break{margin-top:0!important;}
 #standings{flex:1 1 auto!important;min-width:0!important;}
 @media(max-width:850px){#teamLogoSidebar{flex-basis:60px!important;width:60px!important;min-width:60px!important}#teamLogoSidebar .club-crest{width:60px!important;height:60px!important;min-height:60px!important}#teamLogoSidebar .club-crest img{max-width:48px!important;max-height:48px!important}}
+
+/* Remove crest sidebar and restore original table layout */
+#teamLogoSidebar,.table-with-crests{display:none!important;}
+#standings{width:100%!important;max-width:100%!important;}
+body{padding-left:0!important;}
