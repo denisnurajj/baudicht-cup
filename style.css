@@ -304,3 +304,7 @@ section.sponsors{margin-top:42px!important;}
 #sponsorRotationTrack .brand-malerteam{background:#123d20!important;}
 #sponsorRotationTrack .brand-mska{background:#00351b!important;}
 #sponsorRotationTrack .brand-helvetia,#sponsorRotationTrack .brand-gianuzzi,#sponsorRotationTrack .brand-mobilezone,#sponsorRotationTrack .brand-east,#sponsorRotationTrack .brand-treff,#sponsorRotationTrack .brand-swisslife{background:#fff!important;}
+
+
+/* RECUP sponsor: clip the white top/bottom bands from the embedded image */
+.sponsor-grid .sponsor-card img[alt="RECUP"]{clip-path:inset(7% 0 7% 0)!important;transform:scale(1.06)!important;object-fit:contain!important;background:transparent!important;}
