@@ -403,3 +403,8 @@ section.sponsors{margin-top:42px!important;}
 #teamLogoSidebar .club-crest img{max-width:100%;max-height:64px;width:auto;height:auto;object-fit:contain}
 #teamLogoSidebar .crest-empty{display:none}
 @media(max-width:1250px){#teamLogoSidebar{display:none}}
+
+/* Sidebar visibility/layout correction */
+#teamLogoSidebar{display:flex!important;width:120px!important;left:12px!important;top:145px!important;bottom:16px!important}
+@media(min-width:851px){body{padding-left:145px!important}}
+@media(max-width:850px){#teamLogoSidebar{display:none!important}body{padding-left:0!important}}
