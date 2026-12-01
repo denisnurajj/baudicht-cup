@@ -469,25 +469,3 @@ body{padding-left:0!important;}
 body{padding-left:0!important;margin-left:0!important;}
 #standings{width:100%!important;max-width:100%!important;flex:none!important;}
 
-/* Baudicht Cup trophy watermark behind the live standings */
-#standings{position:relative;isolation:isolate;overflow:hidden;}
-#standings::after{content:"";position:absolute;z-index:0;pointer-events:none;top:0;right:0;width:62%;height:100%;background-image:url('baudicht-cup-trophy.svg');background-repeat:no-repeat;background-position:right center;background-size:contain;opacity:.13;}
-#standings table{position:relative;z-index:1;background-color:transparent!important;}
-#standings table th,#standings table td{background-color:rgba(12,15,25,.82)!important;}
-#standings tbody tr:nth-child(even) td{background-color:rgba(12,15,25,.76)!important;}
-
-/* WATERMARK VISIBILITY FIX: trophy painted directly on table background */
-#standings::after{display:none!important;}
-#standings table{background-image:url('baudicht-cup-trophy.svg')!important;background-repeat:no-repeat!important;background-position:right 8px center!important;background-size:auto 92%!important;background-color:#0b1b3d!important;}
-#standings table th{background:rgba(20,25,40,.96)!important;}
-#standings table td{background:rgba(11,20,42,.48)!important;}
-#standings tbody tr:nth-child(even) td{background:rgba(11,20,42,.38)!important;}
-#standings tbody tr:nth-child(-n+8) td{background:rgba(20,60,48,.48)!important;}
-#standings tbody tr:nth-child(n+10):nth-child(-n+25) td{background:rgba(55,45,20,.40)!important;}
-@media(max-width:600px){#standings table{background-position:right center!important;background-size:auto 75%!important;}}
-
-/* Restore clean readable standings while troubleshooting watermark */
-#standings table{background:#161616!important;background-image:none!important;}
-#standings th{background:#222!important;}
-#standings td{background:transparent!important;}
-#standings tbody tr:nth-child(even){background:#111!important;}
