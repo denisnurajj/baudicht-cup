@@ -242,3 +242,13 @@ section.sponsors{margin-top:42px!important;}
  #nextmatch .next-teams>span .team-name{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
  #nextmatch .next-teams>strong{font-size:12px!important;min-width:30px!important;}
 }
+
+/* Sponsor cards: correct brand-colored backgrounds, no duplicate text F+F tile, larger undistorted originals */
+.sponsor-grid .sponsor-card{background:#fff!important;border-color:#d7d7d7!important;color:#111!important;}
+.sponsor-grid .sponsor-card img{max-width:98%!important;max-height:108px!important;width:auto!important;height:auto!important;object-fit:contain!important;}
+.sponsor-grid .sponsor-card img[alt="ASI"]{max-width:99%!important;max-height:108px!important;}
+.sponsor-grid .sponsor-card img[alt="RECUP"]{max-width:99%!important;max-height:108px!important;}
+.sponsor-grid .sponsor-card img[alt="Das Malerteam"]{max-width:99%!important;max-height:108px!important;}
+.sponsor-grid .sponsor-card img[alt="Gianuzzi Bad- und Haustechnik"]{max-width:99%!important;max-height:108px!important;}
+.sponsor-grid .sponsor-card img[alt="Helvetia Arlind Amidi"]{max-width:99%!important;max-height:108px!important;}
+.sponsor-grid .sponsor-card img[alt="MSKA Immobilien GmbH"]{max-width:99%!important;max-height:108px!important;}
