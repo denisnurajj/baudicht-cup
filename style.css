@@ -441,3 +441,10 @@ body{padding-left:0!important;}
 #teamLogoSidebar .club-crest:first-child{margin-top:42px!important;}
 #teamLogoSidebar .club-crest img{max-width:60px!important;max-height:60px!important;}
 #teamLogoSidebar .club-crest.playoff-break{margin-top:0!important;}
+
+/* Requested final appearance: crests touching the standings table, no visible panel */
+.table-with-crests{gap:0!important;margin:0!important;}
+#teamLogoSidebar{width:64px!important;min-width:64px!important;flex:0 0 64px!important;background:transparent!important;border:0!important;}
+#teamLogoSidebar .club-crest{width:64px!important;height:72px!important;min-height:72px!important;background:transparent!important;border:0!important;padding:0!important;}
+#teamLogoSidebar .club-crest:first-child{margin-top:42px!important;}
+#teamLogoSidebar .club-crest img{max-width:56px!important;max-height:56px!important;}
