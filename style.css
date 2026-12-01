@@ -479,3 +479,15 @@ body{padding-left:0!important;margin-left:0!important;}
 #table.tab #standings td{background:rgba(11,11,11,.48)!important;}
 #table.tab #standings::after{display:none!important;content:none!important;}
 @media(max-width:850px){#table.tab #standings::before{right:-4%!important;width:68%!important;min-height:420px!important;opacity:.24!important;}}
+
+/* TROPHY WATERMARK HARD RESET - DEC 1 */
+#table.tab{position:relative!important;isolation:isolate!important;overflow:hidden!important;}
+#table.tab::before{content:""!important;position:absolute!important;display:block!important;top:65px!important;right:0!important;bottom:0!important;width:65%!important;background-image:url("./baudicht-trophy-watermark.svg?v=5")!important;background-repeat:no-repeat!important;background-position:center center!important;background-size:contain!important;opacity:.55!important;pointer-events:none!important;z-index:0!important;}
+#table.tab h2,#table.tab #standings{position:relative!important;z-index:1!important;}
+#table.tab #standings,#table.tab #standings table{background:transparent!important;}
+#table.tab #standings::before,#table.tab #standings::after{content:none!important;display:none!important;}
+#table.tab #standings table{position:relative!important;z-index:1!important;}
+#table.tab #standings tr,#table.tab #standings tbody tr:nth-child(even){background:transparent!important;}
+#table.tab #standings td{background:rgba(5,15,39,.45)!important;}
+#table.tab #standings th{background:rgba(18,48,95,.88)!important;}
+@media(max-width:850px){#table.tab::before{width:95%!important;opacity:.42!important;background-position:center center!important;}}
