@@ -492,3 +492,13 @@ header,main,footer{position:relative!important;z-index:1!important;}
 #standings td{background:rgba(4,16,42,.40)!important;}
 #standings th{position:relative!important;z-index:1!important;}
 @media(max-width:850px){#standings::after{width:55%!important;opacity:.25!important;}}
+
+/* FINAL: trophy watermark on live standings section, beneath table text */
+#table.tab{position:relative!important;isolation:isolate!important;background-image:url('./baudicht-trophy-watermark.svg?v=3')!important;background-repeat:no-repeat!important;background-position:right 24px center!important;background-size:min(44vw,560px) auto!important;}
+#table.tab h2,#table.tab #standings{position:relative!important;z-index:1!important;}
+#table.tab #standings{background:transparent!important;overflow:visible!important;}
+#table.tab #standings::before,#table.tab #standings::after{display:none!important;content:none!important;}
+#table.tab #standings table{position:relative!important;z-index:1!important;background:transparent!important;}
+#table.tab #standings tbody tr{background:transparent!important;}
+#table.tab #standings td{background:rgba(5,20,50,.56)!important;}
+@media(max-width:850px){#table.tab{background-position:right -40px center!important;background-size:min(65vw,440px) auto!important;}}
