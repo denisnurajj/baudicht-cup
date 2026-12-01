@@ -469,3 +469,10 @@ body{padding-left:0!important;}
 body{padding-left:0!important;margin-left:0!important;}
 #standings{width:100%!important;max-width:100%!important;flex:none!important;}
 
+
+/* Live-only subtle trophy background. Admin page remains untouched. */
+body{background-image:linear-gradient(rgba(4,14,42,.18),rgba(4,14,42,.18)),url('baudicht-trophy-watermark.svg')!important;background-repeat:no-repeat!important;background-position:right 8% center!important;background-size:min(46vw,650px) auto!important;background-attachment:fixed!important;}
+@media(max-width:850px){body{background-position:right -10% center!important;background-size:min(68vw,460px) auto!important;background-attachment:scroll!important;}}
+#standings{background-color:rgba(5,20,50,.28)!important;position:relative!important;}
+#standings table{background-color:rgba(5,20,50,.35)!important;}
+#standings td{background-color:rgba(5,20,50,.28)!important;}
