@@ -468,3 +468,10 @@ body{padding-left:0!important;}
 #teamLogoSidebar,.table-with-crests{display:none!important;}
 body{padding-left:0!important;margin-left:0!important;}
 #standings{width:100%!important;max-width:100%!important;flex:none!important;}
+
+/* Baudicht Cup trophy watermark behind the live standings */
+#standings{position:relative;isolation:isolate;overflow:hidden;}
+#standings::after{content:"";position:absolute;z-index:0;pointer-events:none;top:0;right:0;width:62%;height:100%;background-image:url('baudicht-cup-trophy.svg');background-repeat:no-repeat;background-position:right center;background-size:contain;opacity:.13;}
+#standings table{position:relative;z-index:1;background-color:transparent!important;}
+#standings table th,#standings table td{background-color:rgba(12,15,25,.82)!important;}
+#standings tbody tr:nth-child(even) td{background-color:rgba(12,15,25,.76)!important;}
