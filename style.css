@@ -252,3 +252,17 @@ section.sponsors{margin-top:42px!important;}
 .sponsor-grid .sponsor-card img[alt="Gianuzzi Bad- und Haustechnik"]{max-width:99%!important;max-height:108px!important;}
 .sponsor-grid .sponsor-card img[alt="Helvetia Arlind Amidi"]{max-width:99%!important;max-height:108px!important;}
 .sponsor-grid .sponsor-card img[alt="MSKA Immobilien GmbH"]{max-width:99%!important;max-height:108px!important;}
+
+/* Sponsor card brand colors, full-bleed image tiles with natural aspect ratio */
+.sponsor-grid .sponsor-card{padding:0!important;box-sizing:border-box!important;background:#fff!important;}
+.sponsor-grid .sponsor-card img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;margin:0!important;padding:0!important;}
+.sponsor-grid .sponsor-card:nth-child(1){background:#fff!important;}
+.sponsor-grid .sponsor-card:nth-child(3){background:#3035a5!important;}
+.sponsor-grid .sponsor-card:nth-child(6){background:#ffeb00!important;}
+.sponsor-grid .sponsor-card:nth-child(7){background:#101626!important;}
+.sponsor-grid .sponsor-card:nth-child(8){background:#fff!important;}
+.sponsor-grid .sponsor-card:nth-child(9){background:#fff!important;}
+.sponsor-grid .sponsor-card:nth-child(10){background:#fff!important;}
+.sponsor-grid .sponsor-card:nth-child(11){background:#fff!important;}
+.sponsor-grid .sponsor-card:nth-child(6) img,.sponsor-grid .sponsor-card:nth-child(3) img,.sponsor-grid .sponsor-card:nth-child(7) img,.sponsor-grid .sponsor-card:nth-child(11) img{object-fit:cover!important;}
+.sponsor-grid .sponsor-card:nth-child(8) img,.sponsor-grid .sponsor-card:nth-child(9) img,.sponsor-grid .sponsor-card:nth-child(10) img{object-fit:contain!important;}
