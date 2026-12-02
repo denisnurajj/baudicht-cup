@@ -520,3 +520,24 @@ main{background:transparent!important;}
 
 /* Disable duplicate table overlays; use the trophy in the page background only */
 #table.tab::before,#table.tab::after,#table.tab #standings::before,#table.tab #standings::after{content:none!important;display:none!important;}
+
+
+/* Featured match rows: lock both logo columns to the same vertical guides */
+#nextmatch .next-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;align-items:center!important;column-gap:12px!important;}
+#nextmatch .next-teams>span{display:grid!important;grid-template-columns:minmax(0,1fr) 58px!important;align-items:center!important;gap:8px!important;width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important;}
+#nextmatch .next-teams>span:first-child{grid-template-columns:minmax(0,1fr) 58px!important;text-align:right!important;}
+#nextmatch .next-teams>span:last-child{grid-template-columns:58px minmax(0,1fr)!important;text-align:left!important;}
+#nextmatch .next-teams>span:first-child img.team-logo{grid-column:2!important;grid-row:1!important;justify-self:end!important;}
+#nextmatch .next-teams>span:last-child img.team-logo{grid-column:1!important;grid-row:1!important;justify-self:start!important;}
+#nextmatch .next-teams>span .team-name{display:block!important;min-width:0!important;width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
+#nextmatch .next-teams>span:first-child .team-name{grid-column:1!important;grid-row:1!important;text-align:right!important;}
+#nextmatch .next-teams>span:last-child .team-name{grid-column:2!important;grid-row:1!important;text-align:left!important;}
+#nextmatch .next-teams>span img.team-logo{width:54px!important;height:54px!important;min-width:54px!important;max-width:54px!important;flex:none!important;object-fit:contain!important;margin:0!important;}
+@media(max-width:600px){
+#nextmatch .next-teams{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)!important;column-gap:4px!important;}
+#nextmatch .next-teams>span,#nextmatch .next-teams>span:first-child{grid-template-columns:minmax(0,1fr) 42px!important;gap:5px!important;}
+#nextmatch .next-teams>span:last-child{grid-template-columns:42px minmax(0,1fr)!important;}
+#nextmatch .next-teams>span img.team-logo{width:38px!important;height:38px!important;min-width:38px!important;max-width:38px!important;padding:3px!important;}
+#nextmatch .next-teams>span .team-name{font-size:clamp(11px,3vw,15px)!important;line-height:1.12!important;}
+#nextmatch .next-teams>strong{font-size:12px!important;min-width:0!important;}
+}
