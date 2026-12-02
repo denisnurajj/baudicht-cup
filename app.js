@@ -28,3 +28,4 @@ load().then(()=>{if(!adminPage)poll();});if(!adminPage)setInterval(poll,2500);
 window.BC.load=load;window.BC.render=render;window.BC.standings=standings;window.BC.esc=esc;window.BC.advance=()=>false;
 window.BC.syncPlayoffs=syncPlayoffs;window.BC.timeLabel=timeLabel;window.BC.playoffOffsets=playoffOffsets;window.BC.makeFixtures=makeFixtures;window.BC.save=async()=>{if(!db)throw new Error('Supabase nicht verbunden');data=normalize(window.BC.data||data);window.BC.data=data;const {error}=await db.from('tournament_state').upsert({id:1,state:data});if(error)throw error;lastStateJson=JSON.stringify(data);render();return true;};
 })();
+// GitHub Pages redeploy trigger
