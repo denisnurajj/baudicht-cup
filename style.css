@@ -59,8 +59,8 @@ header p{font-size:clamp(15px,2.3vw,19px)!important;font-weight:900!important;co
 /* Instagram link */
 .instagram-link{display:flex;justify-content:center;align-items:center;gap:10px;margin:22px auto 8px;padding:13px 20px;width:max-content;max-width:100%;border:1px solid #75a8ef;border-radius:10px;background:linear-gradient(135deg,#153f8b,#071a46);color:#fff;text-decoration:none;font-weight:900;letter-spacing:1px;box-shadow:0 5px 18px rgba(0,0,0,.2);transition:transform .15s ease,filter .15s ease}.instagram-link:hover{transform:translateY(-2px);filter:brightness(1.15)}
 
-/* Instagram's original gradient logo icon */
-.instagram-icon{display:inline-block;width:38px;height:38px;flex:0 0 38px;vertical-align:middle;border:0;background:none;position:static}
+/* Instagram mark: clearer, true-to-brand proportions */
+.instagram-icon{display:inline-block;width:48px;height:48px;flex:0 0 48px;vertical-align:middle;border:0;background:none;position:static;overflow:visible}
 
 /* Current match + next teams ready */
 .current-game{padding-bottom:16px;border-bottom:1px solid rgba(160,200,255,.3);margin-bottom:16px}.ready-divider{font-weight:900;letter-spacing:2px;color:#9ec8ff;font-size:13px;margin:10px 0}.next-match .current-game .next-label{color:#fff}.next-match .ready-divider{color:#ffd76a}
