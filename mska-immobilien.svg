@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 292">
+<rect width="532" height="292" fill="#fff"/>
+<g fill="#c4a45d">
+<path d="M9 149 124 15 160 58 148 69 137 42 44 149Z"/>
+<path d="M98 149 214 15 265 74 252 74 214 43 132 149Z"/>
+</g>
+<path fill="#4d6068" d="M28 50h38v22H28z M28 50 66 50 28 105z"/>
+<text x="202" y="157" font-family="Arial,Helvetica,sans-serif" font-size="91" font-weight="500" letter-spacing="-4" fill="#4d6068">MSKA</text>
+<text x="9" y="231" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="300" letter-spacing="1" fill="#c4a45d">IMMOBILIEN</text>
+<path d="M12 260H198 M300 260H486" stroke="#c4a45d" stroke-width="2"/>
+<text x="208" y="268" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#4d6068">GmbH</text>
+</svg>
