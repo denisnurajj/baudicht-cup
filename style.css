@@ -541,3 +541,19 @@ main{background:transparent!important;}
 #nextmatch .next-teams>span .team-name{font-size:clamp(11px,3vw,15px)!important;line-height:1.12!important;}
 #nextmatch .next-teams>strong{font-size:12px!important;min-width:0!important;}
 }
+
+
+/* Mobile featured matches: stack each team name directly below its crest */
+@media(max-width:600px){
+#nextmatch .next-teams>span,
+#nextmatch .next-teams>span:first-child,
+#nextmatch .next-teams>span:last-child{
+display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:7px!important;width:100%!important;min-width:0!important;text-align:center!important;
+}
+#nextmatch .next-teams>span img.team-logo{
+display:block!important;order:0!important;width:54px!important;height:54px!important;min-width:54px!important;max-width:54px!important;object-fit:contain!important;margin:0 auto!important;
+}
+#nextmatch .next-teams>span .team-name{
+display:block!important;order:1!important;width:100%!important;min-width:0!important;text-align:center!important;overflow-wrap:anywhere!important;word-break:normal!important;font-size:clamp(11px,3.2vw,15px)!important;line-height:1.15!important;
+}
+}
